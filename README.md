@@ -2,7 +2,7 @@
 
 Hệ thống Mạng xã hội & Chat trực tuyến dành cho sinh viên PTIT, tích hợp AI kiểm duyệt nội dung tự động (PhoBERT).
 
----
+
 
 ##  1. Tải Tài Nguyên Từ Google Drive
 
@@ -14,7 +14,7 @@ Do giới hạn dung lượng lưu trữ trên GitHub (mô hình AI và dataset)
   - `ai_training_data/`: Dataset `.csv` và mã nguồn huấn luyện mô hình PhoBERT (`.ipynb`).
   - `docker-compose.yml`: File cấu hình chạy toàn bộ hệ thống (Web + AI + MySQL) chỉ bằng 1 câu lệnh.
 
----
+
 
 ##  2. Cấu Trúc Thư Mục Sau Khi Tải Về
 
@@ -28,7 +28,7 @@ ptit-social-chat/
 └── ai_training_data/      # Dataset (.csv) và mã nguồn huấn luyện PhoBERT (.ipynb)
 ```
 
----
+
 
 ##  3. Cách Khởi Chạy Hệ Thống
 
@@ -50,7 +50,7 @@ ptit-social-chat/
    - Linux/macOS: `./mvnw spring-boot:run`
    *(Hoặc chạy trực tiếp file `SocialchatApplication.java` trong IDE)*.
 
----
+
 
 ##  4. Truy Cập Hệ Thống
 
