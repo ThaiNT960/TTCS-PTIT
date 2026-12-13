@@ -4,7 +4,7 @@ Hệ thống Mạng xã hội & Chat trực tuyến dành cho sinh viên PTIT, t
 
 ---
 
-## 📦 1. Tải Tài Nguyên Từ Google Drive
+##  1. Tải Tài Nguyên Từ Google Drive
 
 Do giới hạn dung lượng lưu trữ trên GitHub (mô hình AI và dataset), các tài nguyên liên quan được lưu trữ trên Google Drive:
 
@@ -16,7 +16,7 @@ Do giới hạn dung lượng lưu trữ trên GitHub (mô hình AI và dataset)
 
 ---
 
-## 📁 2. Cấu Trúc Thư Mục Sau Khi Tải Về
+##  2. Cấu Trúc Thư Mục Sau Khi Tải Về
 
 Đặt các thư mục và file từ Google Drive cùng cấp với `social_chat_web/`:
 
@@ -30,7 +30,7 @@ ptit-social-chat/
 
 ---
 
-## 🚀 3. Cách Khởi Chạy Hệ Thống
+##  3. Cách Khởi Chạy Hệ Thống
 
 ### Cách 1: Khởi chạy trọn bộ bằng Docker Compose (Khuyên dùng)
 1. Mở **Terminal / PowerShell** tại thư mục gốc chứa file `docker-compose.yml`.
@@ -52,13 +52,13 @@ ptit-social-chat/
 
 ---
 
-## 🌐 4. Truy Cập Hệ Thống
+##  4. Truy Cập Hệ Thống
 
 Sau khi chạy lệnh thành công, mở trình duyệt và truy cập:
  **[http://localhost:8080/login.html](http://localhost:8080/login.html)**
 
-### 👥 Tài khoản thử nghiệm:
-> 🔑 **Mật khẩu chung cho tất cả tài khoản:** `password123`
+###  Tài khoản thử nghiệm:
+>  **Mật khẩu chung cho tất cả tài khoản:** `password123`
 
 - **Tài khoản Quản trị (Admin):** `adminc@ptit.edu.vn`
 - **Tài khoản Sinh viên (User):** 
